@@ -7,4 +7,7 @@ param(
 )
 
 $sum = $Number1 + $Number2
+
+Write-Output $Number1
+Write-Output $Number2
 Write-Output $sum
