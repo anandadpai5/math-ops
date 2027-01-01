@@ -9,6 +9,6 @@ param(
     [double]$Number3
 )
 
-$sum = $Number2 + $Number3 
+$sum = $Number1 + $Number2 + $Number3 
 
 Write-Output $sum
